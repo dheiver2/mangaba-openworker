@@ -36,13 +36,11 @@ Baixe somente deste repositório.
 
 A partir da **v0.1.51** o código-fonte do Mangaba é **proprietário** — cópia, redistribuição e
 derivados exigem autorização por escrito ([LICENSE](LICENSE)). O uso dos binários oficiais é
-livre e gratuito, inclusive comercial. O código herdado do
-[OpenWorker](https://github.com/andrewyng/openworker) (Andrew Ng) permanece sob MIT
-([LICENSES/openworker-MIT.txt](LICENSES/openworker-MIT.txt)), assim como as versões do Mangaba
-até a 0.1.50, publicadas sob MIT nas tags deste repositório.
+livre e gratuito, inclusive comercial. As versões do Mangaba até a 0.1.50 foram publicadas sob
+MIT nas tags deste repositório.
 
 <sub>feito em Alagoas 🇧🇷</sub>
 
 ## Propriedade intelectual
 
-Este projeto é propriedade intelectual da **Mangaba AI** ([mangaba.ia.br](https://mangaba.ia.br)). A Mangaba AI está em constituição: até a abertura do CNPJ, a titularidade está registrada em nome do fundador, Dheiver Santos, e será cedida integralmente à empresa. O código herdado do OpenWorker continua sob a licença MIT de Andrew Ng ([LICENSES/openworker-MIT.txt](LICENSES/openworker-MIT.txt)).
+Este projeto é propriedade intelectual da **Mangaba AI** ([mangaba.ia.br](https://mangaba.ia.br)). A Mangaba AI está em constituição: até a abertura do CNPJ, a titularidade está registrada em nome do fundador, Dheiver Santos, e será cedida integralmente à empresa.
