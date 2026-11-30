@@ -20,10 +20,5 @@ RECLAMAÇÃO, DANO OU OUTRA RESPONSABILIDADE DECORRENTE DO USO DO SOFTWARE.
 
 ---
 
-CÓDIGO HERDADO (atribuição obrigatória)
-
-Este produto é derivado do OpenWorker (https://github.com/andrewyng/openworker),
-Copyright (c) 2024 Andrew Ng, licenciado sob MIT. O texto integral da licença MIT
-do código herdado está em LICENSES/openworker-MIT.txt e permanece válido para as
-porções herdadas, conforme exigido pela própria licença. As versões do Mangaba
-até a 0.1.50, publicadas sob MIT, permanecem sob MIT.
+As versões do Mangaba até a 0.1.50, publicadas sob MIT, permanecem sob MIT.
+Avisos de licença adicionais: pasta LICENSES/.
