@@ -42,3 +42,7 @@ livre e gratuito, inclusive comercial. O código herdado do
 até a 0.1.50, publicadas sob MIT nas tags deste repositório.
 
 <sub>feito em Alagoas 🇧🇷</sub>
+
+## Propriedade intelectual
+
+Este projeto é propriedade intelectual da **Mangaba AI** ([mangaba.ia.br](https://mangaba.ia.br)). A Mangaba AI está em constituição: até a abertura do CNPJ, a titularidade está registrada em nome do fundador, Dheiver Santos, e será cedida integralmente à empresa. O código herdado do OpenWorker continua sob a licença MIT de Andrew Ng ([LICENSES/openworker-MIT.txt](LICENSES/openworker-MIT.txt)).
